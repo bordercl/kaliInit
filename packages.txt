@@ -36,3 +36,4 @@ mono-devel
 #bloodhound
 ligolo-ng
 ligolo-ng-common-binaries
+sshpass
