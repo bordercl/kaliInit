@@ -37,3 +37,4 @@ mono-devel
 ligolo-ng
 ligolo-ng-common-binaries
 sshpass
+feroxbuster
