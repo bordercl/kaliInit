@@ -32,7 +32,7 @@ steghide
 p7zip-full
 gcc-x86-64-linux-gnu
 passwordsafe
-python3-certipy
+#python3-certipy
 mono-utils
 mono-devel
 #bloodhound
