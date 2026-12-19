@@ -16,11 +16,6 @@ wget -qO- https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-kali.sh
 
 ## コマンド一覧
 
-🖥 VMware Shared Folder（bind mount）
-```sh
-curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/vmshare.sh | zsh
-```
-
 📦 パッケージ一括インストール
 ```sh
 curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/install-packages.sh | zsh
@@ -63,13 +58,15 @@ curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-anthy-j
 以下のスクリプトは **root 権限での実行が前提**です。  
 そのため、`curl | sudo zsh` の形式で実行してください。
 
-✔ 条件  
-- `/etc` 配下の設定ファイルのみを書き換える  
-- `systemd` / `service` の操作のみを行う  
-- `$HOME` を一切使用しない  
-- ユーザー依存の設定を含まない  
+📂 VMware共有フォルダの自動マウント設定
 
-上記条件を満たすため、**root 実行でも安全に動作する設計**になっています。
+`/etc/fstab` に設定を追加し、systemdの設定再読み込みとマウントを実行します。
+
+```sh
+curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/enable-vmsahre.sh | sudo zsh
+```
+
+> 初期設定は共有名 `oscp`・`htb`、マウント先 `/home/kali/oscp`・`/home/kali/htb`、UID・GID `1000` です。環境が異なる場合は、スクリプト内の設定を変更してください。
 
 🔐 LightDM 自動ログイン有効化
 ```sh
