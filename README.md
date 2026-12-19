@@ -63,7 +63,7 @@ curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-anthy-j
 `/etc/fstab` に設定を追加し、systemdの設定再読み込みとマウントを実行します。
 
 ```sh
-curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/enable-vmsahre.sh | sudo zsh
+curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/enable-vmshare.sh | sudo zsh
 ```
 
 > 初期設定は共有名 `oscp`・`htb`、マウント先 `/home/kali/oscp`・`/home/kali/htb`、UID・GID `1000` です。環境が異なる場合は、スクリプト内の設定を変更してください。
