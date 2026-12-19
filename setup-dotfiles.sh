@@ -1,4 +1,9 @@
 #!/usr/bin/env zsh
+# 設定先: ~/.zshrc
+# - ~/bin と ~/go/bin をPATHに追加
+# - 端末操作を ~/Logs/ に自動保存
+# - 指定したPythonツールの警告を非表示
+
 set -euo pipefail
 
 # 実行時にASCIIアートを表示する
