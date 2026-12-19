@@ -41,6 +41,11 @@ curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/add-firefox-e
 curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-firefox-aboutConfig.sh | zsh
 ```
 
+🏠 ドットファイル設定（PATH・端末ログ・Python警告）
+```sh
+curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-dotfiles.sh | bash
+```
+
 🖥 Terminator ショートカット設定
 ```sh
 curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-terminator-shortcuts.zsh | zsh
