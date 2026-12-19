@@ -43,7 +43,7 @@ curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-firefox
 
 🏠 ドットファイル設定（PATH・端末ログ・Python警告）
 ```sh
-curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-dotfiles.sh | bash
+curl -sSL https://raw.githubusercontent.com/bordercl/kaliInit/main/setup-dotfiles.sh | zsh
 ```
 
 🖥 Terminator ショートカット設定
