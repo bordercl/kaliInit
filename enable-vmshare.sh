@@ -13,6 +13,13 @@ if (( EUID != 0 )); then
   exit 1
 fi
 
+# マウント先のディレクトリを作成します。
+for entry in "${entries[@]}"; do
+  fields=(${=entry})
+  mkdir -p -- "${fields[2]}"
+  print "マウント先を確認しました: ${fields[2]}"
+done
+
 # 同じ行がなければ追加します。
 for entry in "${entries[@]}"; do
   if grep -Fxq -- "$entry" /etc/fstab; then
